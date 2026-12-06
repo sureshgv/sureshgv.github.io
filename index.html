@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Venkat Gummadilli | LLMs, AI Agents, ML Systems</title>
+<meta name="description" content="Venkata Suresh Gummadilli. Principal Software Engineer and researcher working on LLMs, AI agents, and ML systems. Publications, open source, and community.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fbfaf7; --ink: #1d1c1a; --muted: #6b6860; --rule: #e4e1d8;
+    --accent: #9a3412; --tag-bg: #f1eee6; --card: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #151412; --ink: #ebe8e1; --muted: #9c988d; --rule: #2e2c28;
+            --accent: #f0a070; --tag-bg: #24221f; --card: #1c1b18; }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 16px/1.65 Inter, system-ui, sans-serif; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px;
+          display: grid; grid-template-columns: 240px 1fr; gap: 56px; }
+  aside { position: sticky; top: 0; align-self: start; padding: 56px 0 24px; height: 100vh; }
+  main { padding: 56px 0 80px; min-width: 0; }
+  .avatar { width: 96px; height: 96px; border-radius: 50%; background: var(--tag-bg);
+            display: grid; place-items: center; font: 600 32px "Source Serif 4", serif;
+            color: var(--accent); margin-bottom: 18px; overflow: hidden; }
+  .avatar img { width: 100%; height: 100%; object-fit: cover; }
+  h1 { font: 600 26px/1.2 "Source Serif 4", Georgia, serif; margin: 0 0 6px; }
+  .role { color: var(--muted); font-size: 14px; margin: 0 0 20px; }
+  nav a, .links a { display: block; font-size: 14px; padding: 3px 0; color: var(--ink); }
+  nav a:hover, .links a:hover { color: var(--accent); text-decoration: none; }
+  .links { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--rule); }
+  .links a { color: var(--muted); font-family: "JetBrains Mono", monospace; font-size: 13px; }
+  section { margin-bottom: 52px; scroll-margin-top: 24px; }
+  h2 { font: 600 13px Inter, sans-serif; letter-spacing: .12em; text-transform: uppercase;
+       color: var(--muted); margin: 0 0 18px; padding-bottom: 8px; border-bottom: 1px solid var(--rule); }
+  h3 { font: 600 15px Inter, sans-serif; margin: 26px 0 10px; }
+  .lede { font: 400 20px/1.55 "Source Serif 4", Georgia, serif; margin: 0 0 16px; }
+  p { margin: 0 0 14px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; list-style: none; }
+  .chips li { background: var(--tag-bg); border-radius: 4px; padding: 4px 10px; font-size: 13.5px; }
+  .item { padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .item:last-child { border-bottom: 0; }
+  .title { font: 600 17px/1.4 "Source Serif 4", Georgia, serif; }
+  .meta { color: var(--muted); font-size: 14px; margin-top: 2px; }
+  .desc { font-size: 14.5px; margin-top: 6px; }
+  .me { font-weight: 600; color: var(--ink); }
+  .tag { display: inline-block; font: 500 11px "JetBrains Mono", monospace; text-transform: uppercase;
+         letter-spacing: .04em; padding: 2px 7px; border-radius: 3px; margin-left: 8px;
+         background: var(--tag-bg); color: var(--muted); vertical-align: 2px; white-space: nowrap; }
+  .tag.ok { color: var(--accent); }
+  .row { display: grid; grid-template-columns: 110px 1fr; gap: 16px; padding: 10px 0;
+         border-bottom: 1px solid var(--rule); font-size: 15px; }
+  .row:last-child { border-bottom: 0; }
+  .when { color: var(--muted); font: 13px "JetBrains Mono", monospace; padding-top: 2px; }
+  code { font: 13px "JetBrains Mono", monospace; background: var(--tag-bg); padding: 1px 5px; border-radius: 3px; }
+  footer { color: var(--muted); font-size: 13px; border-top: 1px solid var(--rule); padding-top: 18px; }
+  @media (max-width: 760px) {
+    .wrap { grid-template-columns: 1fr; gap: 0; }
+    aside { position: static; height: auto; padding: 36px 0 8px; }
+    nav { display: none; }
+    main { padding-top: 28px; }
+    .row { grid-template-columns: 1fr; gap: 2px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<aside>
+  <!-- To use a photo: add photo.jpg to the repo and replace "VG" with <img src="photo.jpg" alt="Venkat Gummadilli"> -->
+  <div class="avatar">VG</div>
+  <h1>Venkat Gummadilli</h1>
+  <p class="role">Principal Software Engineer, Walmart Global Tech<br>MSAI student, UT Austin<br>Dublin, CA</p>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#interests">Research interests</a>
+    <a href="#publications">Publications</a>
+    <a href="#books">Books</a>
+    <a href="#opensource">Open source</a>
+    <a href="#community">Community and talks</a>
+    <a href="#education">Education</a>
+  </nav>
+  <div class="links">
+    <a href="https://github.com/sureshgv">github/sureshgv</a>
+    <!-- TODO: fill in or delete these three -->
+    <a href="#">linkedin</a>
+    <a href="#">google scholar</a>
+    <a href="mailto:you@example.com">email</a>
+  </div>
+</aside>
+
+<main>
+
+<section id="about">
+  <p class="lede">I build and study large language models and the agents that run on top of them, with a bias toward understanding architectures by reimplementing them at small scale.</p>
+  <p>I am a Principal Software Engineer at Walmart Global Tech, where I work on generative and agentic AI architecture for Marketplace platforms. Over about 17 years in industry I have worked at Walmart, DoorDash, Yahoo, and Doma. Alongside that I am a part-time student in the online MS in Artificial Intelligence program at UT Austin.</p>
+  <p>Outside of work I write about open-weight LLM architectures, contribute to PyTorch, and run a Bay Area meetup on personal AI agents.</p>
+</section>
+
+<section id="interests">
+  <h2>Research interests</h2>
+  <ul class="chips">
+    <li>LLM architectures</li>
+    <li>Reasoning models</li>
+    <li>AI agents and agent harnesses</li>
+    <li>Agentic AI for commerce</li>
+    <li>Small and fine-tuned foundation models</li>
+    <li>Privacy-preserving recommender systems</li>
+    <li>ML systems and distributed training</li>
+  </ul>
+</section>
+
+<section id="publications">
+  <h2>Publications and working papers</h2>
+
+  <div class="item">
+    <div class="title">Privacy-Preserving Recommender Systems: Balancing Personalization with Privacy <span class="tag ok">QRS 2026</span></div>
+    <div class="meta"><span class="me">V. S. Gummadilli</span>, R. K. Jha, V. Nambiar</div>
+    <div class="desc">Federated learning, differential privacy, cohort modeling, and privacy-aware agents for retail recommendation.</div>
+    <!-- TODO: confirm author order and status, add PDF/DOI link -->
+  </div>
+
+  <div class="item">
+    <div class="title">Agentic AI for Marketplace Sellers: A Taxonomy of Tasks, Architectures, and Open Problems <span class="tag">In preparation</span></div>
+    <div class="meta"><span class="me">V. S. Gummadilli</span></div>
+    <div class="desc">Survey of agent systems for online sellers, with a proposed evaluation suite (SellerBench).</div>
+  </div>
+
+  <div class="item">
+    <div class="title">Coding LLMs Under the Microscope <span class="tag">Working paper</span></div>
+    <div class="meta"><span class="me">V. S. Gummadilli</span></div>
+    <div class="desc">Survey of 14 code models with a six-category taxonomy of production failures and a mitigation framework (SACRED).</div>
+  </div>
+
+  <div class="item">
+    <div class="title">A Minimal Reproduction of DeepSeek R1 <span class="tag">In preparation</span></div>
+    <div class="meta"><span class="me">V. S. Gummadilli</span></div>
+    <div class="desc">A small from-scratch implementation of the R1 reasoning recipe with runnable examples, written for a general technical audience.</div>
+    <!-- TODO: working title, replace with the real one; link the Colab notebook -->
+  </div>
+
+  <div class="item">
+    <div class="title">Personal Autonomous Agents: A Survey <span class="tag">Planned</span></div>
+    <div class="meta"><span class="me">V. S. Gummadilli</span></div>
+    <div class="desc">Self-hosted, persistent personal agents of the OpenClaw and Hermes class.</div>
+  </div>
+</section>
+
+<section id="books">
+  <h2>Books</h2>
+
+  <div class="item">
+    <div class="title">Architectural Patterns of Foundation Models <span class="tag">Writing</span></div>
+    <div class="desc">A patterns-first tour of open-weight LLM architectures built from primary sources: papers, technical reports, and config files. One model family per chapter, including DeepSeek V3 and R1.</div>
+  </div>
+
+  <div class="item">
+    <div class="title">Build Your OpenClaw Agent</div>
+    <div class="desc">A hands-on guide to setting up and securing a personal AI agent, in a full technical edition and shorter editions for specific use cases.</div>
+  </div>
+
+  <div class="item">
+    <div class="title">Claude Code for Small Business: From Local Shop to Enterprise Business <span class="tag">Writing</span></div>
+    <div class="meta">with Ranjeet K Jha</div>
+    <div class="desc">Practical automation for small business owners, ecommerce brands, and marketplace sellers.</div>
+  </div>
+
+  <div class="item">
+    <div class="title">The Algorithmic Soul: Bridging Patanjali's Yoga Sutras and Deep Learning <span class="tag">Writing</span></div>
+    <div class="desc">Each chapter pairs a sutra with a machine learning idea, from loss functions to attention to convergence.</div>
+  </div>
+</section>
+
+<section id="opensource">
+  <h2>Open source</h2>
+  <p>I am working toward regular contributions to PyTorch, vLLM, and Apache Spark (PySpark), with a focus on <code>torch.nn</code> and <code>torch.distributed</code>.</p>
+
+  <h3>PyTorch</h3>
+  <div class="row">
+    <div class="when">Dec 2026</div>
+    <div><a href="https://github.com/pytorch/pytorch/pull/207870">pytorch/pytorch#207870</a> <span class="tag ok">Merged</span><br>Docstring fix for <code>get_rank</code>.</div>
+  </div>
+  <div class="row">
+    <div class="when">Dec 2026</div>
+    <div><a href="https://github.com/pytorch/pytorch/issues/208028">pytorch/pytorch#208028</a> <span class="tag">In progress</span><br><code>store_timeout</code> does not restore the timeout on exception in <code>torch.distributed.elastic</code>.</div>
+  </div>
+
+  <h3>Projects and teaching code</h3>
+  <div class="row">
+    <div class="when">2026</div>
+    <div>Mini DeepSeek R1 from scratch. A small, readable implementation used in my meetup demo and book chapter.</div>
+  </div>
+  <div class="row">
+    <div class="when">2026</div>
+    <div>GPT from scratch workshop materials: a complete <code>gpt.py</code>, a Colab notebook, slides, and diagrams.</div>
+  </div>
+  <!-- TODO: link these to their repos once public -->
+</section>
+
+<section id="community">
+  <h2>Community and talks</h2>
+  <p>I organize <strong>openClaw</strong>, a Bay Area meetup for people building and running personal AI agents. Sessions are hands-on and usually end with something running on your own machine.</p>
+  <!-- TODO: add the meetup page link -->
+
+  <h3>Meetup sessions</h3>
+  <div class="row"><div class="when">Nov 2026</div><div>Meta's Muse personal agent: live demo and walkthrough</div></div>
+  <div class="row"><div class="when">2026</div><div>DeepSeek R1 from scratch: architecture and code</div></div>
+  <div class="row"><div class="when">2026</div><div>Loop engineering: from prompts to context to harnesses to loops</div></div>
+  <div class="row"><div class="when">2026</div><div>Build your OpenClaw agent: install, onboard, connect, secure</div></div>
+
+  <h3>Invited teaching</h3>
+  <div class="row"><div class="when">2026</div><div>AICTE ATAL Faculty Development Programme. Two linked sessions: building an LLM from scratch, and building applications with LLMs.</div></div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="row"><div class="when">Current</div><div>MS in Artificial Intelligence (online), The University of Texas at Austin</div></div>
+  <div class="row"><div class="when">Certificate</div><div>Professional Certificate in Machine Learning and Artificial Intelligence, UC Berkeley</div></div>
+  <div class="row"><div class="when">2008</div><div>Master of Computer Applications, Andhra University</div></div>
+</section>
+
+<footer>Last updated December 2026. Views are my own and not those of my employer.</footer>
+
+</main>
+</div>
+</body>
+</html>
